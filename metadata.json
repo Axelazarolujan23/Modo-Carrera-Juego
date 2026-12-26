@@ -1,0 +1,6 @@
+{
+  "name": "Atlético Valderas · Mánager",
+  "description": "Simulador directo de gestión futbolística: controla tu plantilla, dirige el once titular, simula partidos con goleadores y gestiona el presupuesto del club.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
